@@ -1,0 +1,5 @@
+# Hugging Face dataset lmms-lab/multimodal-open-r1-8k-verified, revision e3c8f3adf1dfc2b674cf736181ae6b9f9839a3ce, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/lmms-lab/multimodal-open-r1-8k-verified/resolve/e3c8f3adf1dfc2b674cf736181ae6b9f9839a3ce/.gitattributes
+README.md	447	4d91ebbc8e339f56274434dcb1e4bcc7400c0a9ca5c812c1ddf2b89556ea66eb	size+hf-git-blob-sha1-verified	multimodal-open-r1-8k-verified	https://huggingface.co/datasets/lmms-lab/multimodal-open-r1-8k-verified/resolve/e3c8f3adf1dfc2b674cf736181ae6b9f9839a3ce/README.md
+data/train-00000-of-00001.parquet	376653144	f55a92db80448a54aef1b072f393a4aa221aa4fc3e6bb4bc211ff0d0e4769fd7	size+hf-lfs-sha256-verified	multimodal-open-r1-8k-verified	https://huggingface.co/datasets/lmms-lab/multimodal-open-r1-8k-verified/resolve/e3c8f3adf1dfc2b674cf736181ae6b9f9839a3ce/data/train-00000-of-00001.parquet
